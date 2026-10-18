@@ -15,17 +15,21 @@
 char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
 	size_t	i;
-	size_t	s_allo;
+	size_t	s_len;
 	char	*p;
 
 	i = 0;
+	s_len = ft_strlen(s);
 	if (s == NULL)
 		return NULL;
-	s_allo = start + len;
-	p = malloc(s_allo * sizeof(char) + 1);
+	if (start > s_len)
+		len = 0;
+	if (len > s_len - start)
+		len = s_len - start;
+	p = malloc(len * sizeof(char)+ 1);
 	if (p == NULL)
 		return (NULL);
-	while (i < s_allo)
+	while (i < len)
 	{
 		p[i] = s[start];
 		i++;
@@ -36,5 +40,5 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 }
 int	main()
 {
-	printf("%s", ft_substr("hy saiid", 3, 20));
+	printf("%s", ft_substr("hy saiid", 30, 1));
 }

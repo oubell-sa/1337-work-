@@ -10,8 +10,7 @@ int	ft_isdigit(int c);
 void	*ft_memset(void *s, int c, size_t n);
 void	*ft_bzero(void *s, size_t n);
 void	*ft_calloc(size_t nmeb, size_t size);
-
-
+size_t	ft_strlen(const char *s);
 
 
 #endif
