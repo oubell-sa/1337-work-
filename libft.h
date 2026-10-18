@@ -1,0 +1,17 @@
+#ifndef libft_h
+#define libft_h
+
+#include <stdio.h>
+#include <stddef.h>
+#include <stdint.h>
+#include <stdlib.h>
+int     ft_isalpha(int c);
+int	ft_isdigit(int c);
+void	*ft_memset(void *s, int c, size_t n);
+void	*ft_bzero(void *s, size_t n);
+void	*ft_calloc(size_t nmeb, size_t size);
+
+
+
+
+#endif

@@ -1,0 +1,51 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_calloc.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: saoubell <marvin@42.fr>                    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/10/18 12:27:27 by saoubell          #+#    #+#             */
+/*   Updated: 2026/10/18 15:59:33 by saoubell         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "libft.h"
+
+void	*ft_calloc(size_t nmemb, size_t size)
+{
+	void	*p;
+	size_t	m;
+
+	if (size != 0 && nmemb > SIZE_MAX / size)
+		return (NULL);
+	if (nmeb == 0 || size == 0)
+	{
+		nmeb = 1;
+		size = 1;
+	}
+	m = nmemb * size;
+	p = malloc(m);
+	if (p == NULL)
+		return (NULL);
+	ft_memset(p, 0, m);
+	return (p);
+}
+int	main()
+{
+	int	*p;
+	p = ft_calloc(0, 0);
+	//int	i = 0;
+	printf("%p\n", p);
+	int     *c;
+
+    	c = calloc(0, 0);
+    	printf("%p", c);
+	free (p);
+	/*while (i < 4)
+	{
+		printf("%d",p[i]);
+		i++;
+	}*/
+	return 0;
+}
