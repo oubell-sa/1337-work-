@@ -6,7 +6,7 @@
 /*   By: saoubell <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 17:48:56 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/18 18:40:12 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/23 19:45:57 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,7 +38,7 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	p[i] = '\0';
 	return (p);
 }
-int	main()
+/*int	main()
 {
 	printf("%s", ft_substr("hy saiid", 30, 1));
-}
+}*/
