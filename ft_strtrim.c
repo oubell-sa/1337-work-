@@ -6,7 +6,7 @@
 /*   By: saoubell <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/22 18:43:45 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/23 20:06:17 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/26 15:58:02 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -75,5 +75,5 @@ char *ft_strtrim(char const *s1, char const *set)
 }
 int	main()
 {
-	printf("%s", ft_strtrim("vvvvvvv", "v"));
+	printf(":%s:", ft_strtrim("vvvvvvv", NULL));
 }
