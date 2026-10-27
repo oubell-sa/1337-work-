@@ -6,8 +6,30 @@
 /*   By: saoubell <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/26 15:09:37 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/26 15:17:44 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/26 22:39:46 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#inlcude "libft.h"
+#include "libft.h"
+void	del(void *content)
+{
+	free(content);
+}
+
+void	ft_lstdelone(t_list *lst, void (*del)(void*))
+{
+	del(lst->content);
+	free(lst);
+}
+
+int	main()
+{
+	t_list	*head = NULL;
+	head = malloc(sizeof(t_list));
+	head->content = NULL;//ft_substr("said", 1, 4);
+	head->next = NULL;
+	printf("%s\n", (char *)head->content);
+
+	ft_lstdelone(head, del);
+	printf("%s", (char *)head->content);
+}
