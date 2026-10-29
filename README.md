@@ -1,4 +1,4 @@
-*aThis project has been created as part of the 42 curriculum by saoisaoj*
+*aThis project has been created as part of the 42 curriculum by <saoubell>*
 
 # Libft
 
