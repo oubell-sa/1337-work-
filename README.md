@@ -28,10 +28,15 @@ Include libft.h in your C source files and compile your program with libft.a .
 ## Library Contents
 #### Part 1 — Libc Functions
 Reimplementations of standard C functions, prefixed with ft_.
+- Character checks: ft_isalpha, ft_isdigit, ft_isalnum, ft_isascii, ft_isprint
+- String manipulation: ft_strlen, ft_strlcpy, ft_strlcat, ft_strchr, ft_strrchr, ft_strncmp, ft_strnstr
+- Memory manipulation: ft_memset, ft_bzero, ft_memcpy, ft_memmove, ft_memchr, ft_memcmp
+- Character conversion: ft_toupper, ft_tolower
+- Conversion and allocation: ft_atoi, ft_calloc, ft_strdup
+#### Part 2 — Additional Functions
+    String manipulation: ft_substr, ft_strjoin, ft_strtrim, ft_split
+    Conversion: ft_itoa
+    String iteration: ft_strmapi, ft_striteri
+    File descriptor output: ft_putchar_fd, ft_putstr_fd, ft_putendl_fd, ft_putnbr_fd
 
-    - Character checks: ft_isalpha, ft_isdigit, ft_isalnum, ft_isascii, ft_isprint
-    - String length and manipulation: ft_strlen, ft_strlcpy, ft_strlcat, ft_strrchft_strncmp, ft_strnstr
-    - Memory manipulation: ft_memset, ft_bzero, ft_memcpy, ft_memmove, ft_memchr, ft_memcmp
-    - Character conversion: ft_toupper, ft_tolower
-    - Conversion and allocation: ft_atoi, ft_calloc, ft_strdup
 
