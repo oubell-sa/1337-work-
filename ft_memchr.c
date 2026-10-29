@@ -6,7 +6,7 @@
 /*   By: saoubell <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/17 08:27:05 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/17 10:18:28 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/28 21:26:57 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,7 +29,8 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	}
 	return (NULL);
 }
+/*#include <string.h>
 int	main()
 {
-	printf("%s", (char *)ft_memchr(NULL, 'd', 0));
-}
+	printf("%s", (char *)ft_memchr("saii", 'd', -1));
+}*/

@@ -6,7 +6,7 @@
 /*   By: saoubell <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/17 16:34:18 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/22 18:39:00 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/28 21:43:10 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,12 +38,11 @@ int	ft_atoi(const char *nptr)
 	}
 	return ((int)(signe*result));
 }
-
-int	main()
+/*int	main()
 {
 	//int	a;
 
 	//a = ft_atoi(NULL);
-	//printf("%d", ft_atoi(NULL));
-	printf ("%d", atoi(NULL));
-}
+	printf("%d", ft_atoi("-1"));
+	//printf ("%d", atoi(NULL));
+}*/

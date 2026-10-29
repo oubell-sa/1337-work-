@@ -6,7 +6,7 @@
 /*   By: saoubell <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/15 15:30:58 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/26 11:01:16 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/28 14:38:38 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,9 +35,8 @@ size_t	ft_strlcpy(char *dest, const char *src, size_t size)
 	dest[i] = '\0';
 	return src_len;
 }
-int	main()
+/*int	main()
 {
 	printf("%zu", ft_strlcpy(NULL, "hello", 0));
-	printf("%zu", strlcpy(NULL, "hello", 0));
-}
-
+	//printf("%zu", strlcpy(NULL, NULL, 0));
+}*/

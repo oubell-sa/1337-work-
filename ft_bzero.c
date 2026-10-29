@@ -6,7 +6,7 @@
 /*   By: saoubell <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/15 09:53:25 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/15 10:23:08 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/28 10:26:24 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,11 +17,9 @@ void	ft_bzero(void *s, size_t n)
 	ft_memset(s, '\0', n);
 
 }
-int	main()
+/*int	main()
 {
 	char	s[] = "saiid";
 	ft_bzero(s, 3);
-	printf("%s", s);
-
-}
-
+	printf("%c", s[2]);
+}*/

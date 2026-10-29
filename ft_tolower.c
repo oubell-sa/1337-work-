@@ -6,11 +6,11 @@
 /*   By: saoubell <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/16 09:27:05 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/16 09:46:13 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/28 21:14:18 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "stdlib.h"
+#include "libft.h"
 
 int	ft_tolower(int c)
 {

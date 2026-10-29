@@ -6,11 +6,12 @@
 /*   By: saoubell <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/16 16:28:57 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/17 10:46:39 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/28 21:23:13 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
- int	ft_strncmp(const char *s1, const char *s2, size_t n)
+int	ft_strncmp(const char *s1, const char *s2, size_t n)
 {
 	size_t	b;
 
@@ -25,7 +26,8 @@
 	}
 	return 0;
 }
+#include <string.h> 
 int	main()
 {
-	printf("%d", ft_strncmp("hed", "her", 12));
+	printf("%d", strncmp("had", "hbd", 3));
 }

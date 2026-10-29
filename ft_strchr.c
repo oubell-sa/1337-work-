@@ -6,7 +6,7 @@
 /*   By: saoubell <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/16 09:52:28 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/16 17:03:49 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/28 21:17:49 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,8 +29,8 @@ char	*ft_strchr(const char *s, int c)
 		return ((char *)&s[i]);
 	return (NULL);
 }
-int	main()
+/*int	main()
 {
-	printf("%s", ft_strchr(NULL, 'b'));
+	printf("%s", ft_strchr("bbbcvvv", 'c'));
 	return 0;
-}
+}*/

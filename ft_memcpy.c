@@ -6,34 +6,40 @@
 /*   By: saoubell <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/15 10:27:12 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/22 13:31:38 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/29 00:05:24 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	*ft_memcpy(void *dst, const void *src, size_t n)
+void	*ft_memcpy(void *dest, const void *src, size_t n)
 {
 	size_t	b;
 	const unsigned char	*m;
 	unsigned char	*j;
 
 	b = 0;
-	if (!dst || !src)
-		return NULL;
+	/*if (!dest || !src)
+		return NULL;*/
 	m = (const unsigned char *)src;
-	j = (unsigned char *)dst;
+	j = (unsigned char *)dest;
+	if (dest == src)
+		return (dest);
 	while (b < n)
 	{
 		*j++ = *m++;
 		b++;
 	}
-	return dst;
+	return dest;
 }
+
+#include <string.h>
+#include <stdio.h>
+
 int	main()
 {
-	//char	src[] = "saiid";
-	char	dst[10];
-	ft_memcpy(dst, NULL, 5);
-	printf("%s", dst);
+	unsigned char	dest[] = "khorza";
+	size_t	i = -1;
+	printf("%s", (char *) memcpy(dest, dest, i));
+	return 0;
 }

@@ -6,7 +6,7 @@
 /*   By: saoubell <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/15 11:15:05 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/16 09:47:34 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/28 23:06:01 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,26 +16,35 @@
 {
 	 unsigned char	*p;
 	 const unsigned char	*b;
-	 size_t	i;
+	 //size_t		i = n;
 
-	 i = n;
-	 (const unsigned char*)src = p;
-	 (unsigned char*)dest = b;
-	if(dest == NULL)
-		return 0;
-	if(src == '\0')
-		return dest;
-	if (dest > src)
+	 p = (unsigned char *)dest;
+	 b = (const unsigned char*)src;
+	if(dest == NULL || !src)
+		return NULL;
+	if (p <= b)
 	{
 		ft_memcpy(dest, src, n);
+		printf("saiid");
 		return dest;
 	}
 	else
 	{
-		while (i > 0)
+		while (n > 0)
 		{
-			i--;
-			b[i] = p[i];
+			p[n - 1] = b[n - 1];
+			n--;
 		}
 	}
+	return dest;
 }
+/*
+#include <stdio.h>
+#include <string.h>
+#include "libft.h"
+
+int	main(void)
+{
+	char	str1[50] = "Hello, World!";
+	printf(":%s:", (char *)memmove(str1, str1, -1));
+}*/

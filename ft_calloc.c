@@ -6,7 +6,7 @@
 /*   By: saoubell <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 12:27:27 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/18 15:59:33 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/28 21:46:13 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,7 +31,7 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	ft_memset(p, 0, m);
 	return (p);
 }
-int	main()
+/*int	main()
 {
 	int	*p;
 	p = ft_calloc(0, 0);
@@ -42,10 +42,10 @@ int	main()
     	c = calloc(0, 0);
     	printf("%p", c);
 	free (p);
-	/*while (i < 4)
+	while (i < 4)
 	{
 		printf("%d",p[i]);
 		i++;
-	}*/
+	}
 	return 0;
-}
+}*/

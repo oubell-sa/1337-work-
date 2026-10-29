@@ -6,11 +6,11 @@
 /*   By: saoubell <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/17 13:08:33 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/17 16:34:04 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/28 21:39:54 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "stdio.h"
+#include <stdio.h>
 
 char	*ft_strnstr(const char *big, const char *little, size_t len)
 {
@@ -36,8 +36,7 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	}
 	return (NULL);
 }
-
-int	main()
+/*int	main()
 {
 	printf("%s", ft_strnstr("saiijiid", "bd", 8));
-}
+}*/

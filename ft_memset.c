@@ -6,7 +6,7 @@
 /*   By: saoubell <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 09:16:17 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/15 10:20:16 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/28 23:03:58 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,11 +27,12 @@ void	*ft_memset(void *s, int c, size_t n)
 	}
 	return s;
 }
-/* #include <stdio.h>
+
+#include <string.h>
 int	main()
 {
 	char	tab[] = "ssssh";
-	ft_memset(tab, 'j', 3);
+	ft_memset(tab, 'b', -1);
 	printf("%s", tab);
 	return 0;
-}*/
+}
