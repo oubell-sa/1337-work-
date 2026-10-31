@@ -6,13 +6,13 @@
 /*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/19 13:22:39 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/29 21:11:44 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/31 14:56:38 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "stdio.h"
 
-int	allo(char **v, int position, int len)
+/*int	allo(char **v, int position, int len)
 {
 	int	i;
 
@@ -115,3 +115,4 @@ int	main()
 {
 	printf("%zu", c_word("hell.bhdohwdbwiohdowbwoihdwoibwhdowhd", 'b'));
 }
+*/

@@ -6,7 +6,7 @@
 /*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 09:36:55 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/30 00:10:26 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/31 14:53:37 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 int     ft_isalnum(int c)
 {
-    if (ft_isalpha || ft_isdigit)
+    if (ft_isalpha(c) || ft_isdigit(c))
         return 1;
     return 0;
 }

@@ -6,14 +6,13 @@
 /*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/22 18:42:45 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/29 21:12:04 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/31 15:26:27 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "stdlib.h"
+#include "libft.h"
 
-char	ft_upper(unsigned int, char)
-{
+char	ft_upper(unsigned int, char);
 	
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
@@ -21,11 +20,11 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	int	n;
 	char	*ptr;
 
-	c = (char)s;
-	i = 0;
-	n = ft_strlen(s);
 	if (!s || !f)
 		return (NULL);
+	//c = *(char)s; i do not know the use of it
+	i = 0;
+	n = ft_strlen(s);
 	ptr = malloc(n * (sizeof(char)) + 1);
 	if (!ptr)
 		return (NULL);

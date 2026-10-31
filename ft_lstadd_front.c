@@ -6,7 +6,7 @@
 /*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/29 20:59:16 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/29 21:11:12 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/30 17:16:37 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ void	ft_lstadd_front(t_list **lst, t_list *new)
 	*lst = new;
 }
 
-int	main()
+/*int	main()
 {
 	printf("%zu \n",sizeof(t_list));
 	int	b = 7;
@@ -40,3 +40,4 @@ int	main()
 
 	ft_lstadd_front(&oldn, new);
 	printf("the new next pointer to the new node is %d", *(int*)new->next->content);
+	*/

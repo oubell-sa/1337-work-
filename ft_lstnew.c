@@ -6,12 +6,12 @@
 /*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/29 21:00:16 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/29 21:11:22 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/31 18:11:01 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
- 
+
 t_list	*ft_lstnew(void *content)
 {
 	t_list	*head = NULL;

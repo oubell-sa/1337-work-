@@ -6,13 +6,13 @@
 /*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/21 09:14:39 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/29 21:11:01 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/31 14:55:43 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	ft_allo(char *num, char n, char signe)
+/*void	ft_allo(char *num, char n, char signe)
 {
 	int	i;
 
@@ -75,4 +75,4 @@ char	*ft_itoa(int n)
 	num[ft_count(n)] = '\0';
 	ft_ait_putnbr(num, n);
 	return (num);
-}
+}*/

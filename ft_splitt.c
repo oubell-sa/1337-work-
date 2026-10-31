@@ -6,7 +6,7 @@
 /*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 17:47:11 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/29 21:11:47 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/30 17:13:15 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,7 @@
 #include <stdio.h>
 #include <string.h>
 #include <stdlib.h>
+#include "libft.h"
 
 int     allo(char **v, int position, int len)
 {
@@ -59,7 +60,7 @@ int     m_allo_copy(char **v, char const *s, char sep)
                     if(!allo(v, position, len))
                             return 0;
                     else 
-                        strlcpy(v[position], &s[start], len + 1);
+                        ft_strlcpy(v[position], &s[start], len + 1);
                     position++;
                 }
         }

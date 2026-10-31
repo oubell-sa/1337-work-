@@ -24,6 +24,11 @@ void	ft_putendl_fd(char *s, int fd);
 void	ft_putstr_fd(char *s, int fd);
 char	*ft_substr(char const *s, unsigned int start, size_t len);
 void	*ft_memcpy(void *dest, const void *src, size_t n);
+size_t	ft_strlcpy(char *dst, const char *src, size_t size);
+char	*ft_strrchr(const char *s, int c);
+ int	ft_isalnum(int c);
+
+
 
 
 #endif

@@ -6,7 +6,7 @@
 /*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 12:27:27 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/29 21:10:24 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/10/31 16:20:29 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,11 +17,11 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	void	*p;
 	size_t	m;
 
-	if (size != 0 && nmemb > SIZE_MAX / size)
+	if (size != 0 && nmemb  > SIZE_MAX / size)
 		return (NULL);
-	if (nmeb == 0 || size == 0)
+	if (nmemb == 0 || size == 0)
 	{
-		nmeb = 1;
+		nmemb = 1;
 		size = 1;
 	}
 	m = nmemb * size;
@@ -33,14 +33,15 @@ void	*ft_calloc(size_t nmemb, size_t size)
 }
 /*int	main()
 {
-	int	*p;
-	p = ft_calloc(0, 0);
+	/*int	*p;
+	p = ft_calloc(1844674407370955161, 100);
 	//int	i = 0;
 	printf("%p\n", p);
-	int     *c;
+	free (p);
+	//int     *c;
 
-    	c = calloc(0, 0);
-    	printf("%p", c);
+    c = calloc(0, 0);
+    printf("%p", c);
 	free (p);
 	while (i < 4)
 	{
@@ -48,4 +49,6 @@ void	*ft_calloc(size_t nmemb, size_t size)
 		i++;
 	}
 	return 0;
+	size_t	g = 1844674407370955161 * 100;
+	printf("%zu", g);
 }*/
