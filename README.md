@@ -24,8 +24,14 @@ Available Makefile rules:
 - make re ------------> Recompile the library.
 ```
 ### Usage
-Include libft.h in your C source files and compile your program with libft.a
-
+Include first the header in your code : 
+```c 
+#include "libft.h"
+```
+than compile your program with the library :
+```bash
+cc -Werror -Wextra -Wall main.c libft.a
+```
 ## Library Contents
 #### Part 1 — Libc Functions
 Reimplementations of standard C functions, prefixed with ft_.
