@@ -17,12 +17,14 @@ void	ft_lstadd_front(t_list **lst, t_list *new)
 {
 	new->next = *lst;
 	*lst = new;
+	//printf("the  %d\n", *(int*)new->next->next->content);
 }
 
-/*int	main()
+int	main()
 {
-	printf("%zu \n",sizeof(t_list));
+	//printf("%zu \n",sizeof(t_list));
 	int	b = 7;
+	int	h = 20;
 	t_list	*new = NULL;
 	new = malloc(sizeof(t_list));
 	if (!new)
@@ -38,6 +40,16 @@ void	ft_lstadd_front(t_list **lst, t_list *new)
 	oldn->content = &c;
 	oldn->next = NULL;
 
+	t_list	*sec = malloc (sizeof(t_list));
+	sec->content = &h;
+	sec->next = NULL;
+	oldn->next = sec;
+
 	ft_lstadd_front(&oldn, new);
-	printf("the new next pointer to the new node is %d", *(int*)new->next->content);
-	*/
+	//printf("the  %d", *(int*)new->next->next->content);
+
+
+	printf("new: %d\n", *(int *)new->content);
+	printf("oldn: %d\n", *(int *)oldn->content);
+	printf("oldn next: %d\n", *(int *)oldn->next->content);
+}	
