@@ -29,8 +29,8 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	}
 	return (NULL);
 }
-#include <string.h>
+/*#include <string.h>
 int	main()
 {
 	printf("%s", (char *)ft_memchr("saⵣii", 'b', 5));
-}
+}*/

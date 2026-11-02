@@ -12,21 +12,7 @@
 
 #include "libft.h"
 
-/*void	ft_allo(char *num, char n, char signe)
-{
-	int	i;
-
-	i = 0;
-	if (signe == 'N')
-	{
-		num[i] = '-';
-		i++;
-	}
-	else
-		num[i++] = n;
-}
-
-int	ft_count(int n)
+static int	ft_count(int n)
 {
 	int	i;
 
@@ -50,29 +36,45 @@ int	ft_count(int n)
 	}
 	return (i);
 }
-void	ft_ait_putnbr(char *num, int num)
-{
-	char	signe;
-
-	signe = 'P';
-	if (n < 0)
-	{
-		signe = 'N';
-		n *= -1;
-	}
-	if (n > 9)
-		ft_ait_putnbr(n / 10);
-	ft_allo(num, n % 10 + 48, signe);
-}
 
 char	*ft_itoa(int n)
 {
 	char	*num;
+	long 	i;
+	int		b;
+	int		s;
 
-	num = malloc((ft_count(n) + 1) * sizeof(char));
+	s = 1;
+	i = n;
+	b = ft_count(n);
+	printf("%d\n", b);
+	num = malloc((b + 1)* sizeof(char));
 	if (!num)
 		return (NULL);
-	num[ft_count(n)] = '\0';
-	ft_ait_putnbr(num, n);
+	if(i < 0)
+	{
+		i *= -1;
+		s = -1;
+		//num[0] = '-';
+	}
+	b--;
+	num[b] = '\0';
+	while (b >= 0)
+	{
+		if(s == -1 && b == 0)
+		{
+			num[0] = '-';
+			break ;
+		}
+		num[b] = (i % 10 ) + 48;
+		i /= 10;
+		b--;
+	}
 	return (num);
-}*/
+}
+
+int		main()
+{
+	printf("%s", ft_itoa(67));
+
+}
