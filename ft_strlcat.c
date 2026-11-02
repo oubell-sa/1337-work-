@@ -20,25 +20,30 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	size_t	src_len;
 
 	i = 0;
-	dst_len = ft_strlen(dst);
+	dst_len = 0;
+	if (!dst || !src)
+		return (0);
+	while (dst[dst_len] && dst_len < size)
+		dst_len++;
 	src_len = ft_strlen(src);
 	if (size == 0)
 		return (src_len);
-	while (src[i] && i < size - 1)
+	if (dst_len >= size)
+		return (size + src_len);
+	while (src[i] && i < size - dst_len - 1)
 	{
 		dst[dst_len + i] = src[i];
 		i++;
 	}
-	dst[size + i] = '\0';
+	dst[dst_len + i] = '\0';
 	return (dst_len + src_len);
 }
-#include <bsd/string.h>
+/*#include <bsd/string.h>
 int	main()
 {
-	char	dest[] = "said      ";
-	char	dst[] = "said      ";
-	printf("%zu ::   ", ft_strlcat(dest, "labas", 5));
+	int	b = 0;
+	char	dest[] = "lalal ";
+	b = strlcat(dest, "saiid", 6);
 	printf("%s\n", dest);
-	printf("%zu ::   ", strlcat(dst, "labas", 5));
-	printf("%s\n", dst);
-}
+	printf("%d", b);
+}*/

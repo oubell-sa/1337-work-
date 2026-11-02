@@ -20,7 +20,7 @@ void	ft_lstadd_front(t_list **lst, t_list *new)
 	//printf("the  %d\n", *(int*)new->next->next->content);
 }
 
-int	main()
+/*int	main()
 {
 	//printf("%zu \n",sizeof(t_list));
 	int	b = 7;
@@ -49,7 +49,7 @@ int	main()
 	//printf("the  %d", *(int*)new->next->next->content);
 
 
-	printf("new: %d\n", *(int *)new->content);
-	printf("oldn: %d\n", *(int *)oldn->content);
-	printf("oldn next: %d\n", *(int *)oldn->next->content);
-}	
+	printf("new: %d\n", *(int *)new->content);//7 one 7
+	printf("oldn: %d\n", *(int *)oldn->content);//7 one 8
+	printf("oldn next: %d\n", *(int *)oldn->next->content);//8 one 20
+}*/	
