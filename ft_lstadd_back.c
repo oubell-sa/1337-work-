@@ -14,7 +14,16 @@
 
 void	ft_lstadd_back(t_list **lst, t_list *new)
 {
-	t_list	*bbc = *lst;
+	t_list	*bbc;
+
+	if (!lst || !new)
+		return ;
+	if (!*lst)//this if condition is added by ai 
+	{
+		*lst = new;
+		return ;
+	}
+	bbc = *lst;
 	while (bbc->next != NULL)
 	{
 		bbc = bbc->next;
@@ -22,7 +31,7 @@ void	ft_lstadd_back(t_list **lst, t_list *new)
 	bbc->next = new;
 }
 
-int     main()
+/*int     main()
 {
         t_list  *third = NULL;
         third = malloc(sizeof(t_list));
@@ -41,4 +50,4 @@ int     main()
 	ft_lstadd_back(&head, third);
 
 	printf("%s",(char *)sec->next->content);
-}
+}*/
