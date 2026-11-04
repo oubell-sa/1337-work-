@@ -20,7 +20,7 @@ char	*ft_strdup(const char *s)
 
 	i = 0;
 	n = ft_strlen(s);
-	p = malloc(n);
+	p = malloc(n + 1);
 	while (i < n)
 	{
 		p[i] = s[i];

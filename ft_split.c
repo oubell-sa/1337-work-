@@ -84,7 +84,7 @@ size_t  c_words(char const *s, char c)
                 if (s[i])
                 {
                     w++;
-                    while (s[i] != c)
+                    while (s[i] != c && s[i])
                     i++;
                 }
                 
@@ -105,21 +105,3 @@ char    **ft_split(char const *s, char c)
                 return (NULL);
         return (v);
 }
-/*int main(void)
-{
-    char **result;
-    size_t i;
-
-    result = ft_split(" said maohmadi    labas           dars", ' ');
-    if (!result)
-        return (1);
-    i = 0;
-    while (result[i])
-    {
-        printf("%s\n", result[i]);
-        free(result[i]);
-        i++;
-    }
-    free(result);
-    return (0);
-}*/

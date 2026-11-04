@@ -25,9 +25,9 @@ t_list	*ft_lstnew(void *content)
 	return (head);
 }
 
-int	main()
+/*int	main()
 {
 	//int	b = 4;
 	t_list	*num = ft_lstnew(NULL);
 	printf("%d", *(int *)(*num).content);
-}
+}*/

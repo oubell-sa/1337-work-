@@ -32,7 +32,7 @@ static int	ft_count(int n)
 			n /= 10;
 			i++;
 		}
-		i++;//for the signe
+		i++;
 	}
 	return (i);
 }
@@ -47,7 +47,6 @@ char	*ft_itoa(int n)
 	s = 1;
 	i = n;
 	b = ft_count(n);
-	printf("%d\n", b);
 	num = malloc((b + 1)* sizeof(char));
 	if (!num)
 		return (NULL);
@@ -55,10 +54,9 @@ char	*ft_itoa(int n)
 	{
 		i *= -1;
 		s = -1;
-		//num[0] = '-';
 	}
-	b--;
 	num[b] = '\0';
+	b--;
 	while (b >= 0)
 	{
 		if(s == -1 && b == 0)
@@ -72,9 +70,9 @@ char	*ft_itoa(int n)
 	}
 	return (num);
 }
-
-/*int		main()
+/*int main(void)
 {
-	printf("%s", ft_itoa(67));
 
+	printf("%s", ft_itoa(-30));
+    return (0);
 }*/

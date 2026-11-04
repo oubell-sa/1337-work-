@@ -25,7 +25,7 @@ char	*ft_strrchr(const char *s, int c)
 		return (NULL);
 	while (s[i])
 	{
-		if (s[i] == c)
+		if (s[i] == (unsigned char)c)
 			p = &s[i];
 		i++;
 	}
@@ -33,9 +33,3 @@ char	*ft_strrchr(const char *s, int c)
 		return ((char *)&s[i]);
 	return ((char *)p);
 }
-/*int	main()
-{
-	//char    s[] = "";
-        printf("%s", ft_strrchr("bbbbbc", 'b'));
-
-}*/

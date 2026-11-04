@@ -30,7 +30,7 @@ unsigned int	ft_lstsize(t_list *lst)
 	return (i);
 }
 
-int	main()
+/*int	main()
 {
 	t_list  *third = NULL;
         third = malloc(sizeof(t_list));
@@ -48,4 +48,4 @@ int	main()
 	head->next = sec;
 
 	printf("the number of nodes are : %d", ft_lstsize(head));
-}
+}*/
