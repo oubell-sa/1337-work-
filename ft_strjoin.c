@@ -41,7 +41,7 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	p[i] = '\0';
 	return (p);
 }
-/*int	main()
+/*int	main(void)
 {
 	char	b[] = "";
 	char	s[] = "";

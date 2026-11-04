@@ -10,98 +10,97 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-
-#include <stdio.h>
-#include <string.h>
-#include <stdlib.h>
 #include "libft.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
 
-int     allo(char **v, int position, int len)
+int	allo(char **v, int position, int len)
 {
-        int     i;
+	int	i;
 
-        v[position] = malloc((len + 1) * sizeof(char));//allocating the sub pointer
-        i = 0;
-        if (v[position] == NULL)//making sure our allocation is safe
-        {
-                while (i < position)
-                {
-                        free (v[i]);
-                        i++;
-                }
-                free (v);
-                return (0);
-        }
-        return (1);//allocating went fine
+	v[position] = malloc((len + 1) * sizeof(char));
+	// allocating the sub pointer
+	i = 0;
+	if (v[position] == NULL) // making sure our allocation is safe
+	{
+		while (i < position)
+		{
+			free(v[i]);
+			i++;
+		}
+		free(v);
+		return (0);
+	}
+	return (1); // allocating went fine
 }
 
-int     m_allo_copy(char **v, char const *s, char sep)
+int	m_allo_copy(char **v, char const *s, char sep)
 {
-        int     position;//the position of the pointer of first degree (v[0.1.2.])
-        int     i;
-        int     len;
-        int     start;
+	int	i;
+	int	len;
+	int	start;
 
-        i = 0;
-        position = 0;
-        while (s[i])
-        {
-                len = 0;
-                while (s[i] == sep)
-                    i++;
-                start = i;
-                while (s[i] != sep && s[i])
-                    {
-                        len++;
-                        i++;
-                    }
-                if (len)
-                {
-                    if(!allo(v, position, len))
-                            return 0;
-                    else 
-                        ft_strlcpy(v[position], &s[start], len + 1);
-                    position++;
-                }
-        }
-        v[position] = NULL;//nulling the last spot at c[words]
-        return (1);
+	int position; // the position of the pointer of first degree (v[0.1.2.])
+	i = 0;
+	position = 0;
+	while (s[i])
+	{
+		len = 0;
+		while (s[i] == sep)
+			i++;
+		start = i;
+		while (s[i] != sep && s[i])
+		{
+			len++;
+			i++;
+		}
+		if (len)
+		{
+			if (!allo(v, position, len))
+				return (0);
+			else
+				ft_strlcpy(v[position], &s[start], len + 1);
+			position++;
+		}
+	}
+	v[position] = NULL; // nulling the last spot at c[words]
+	return (1);
 }
 
-size_t  c_words(char const *s, char c)
+size_t	c_words(char const *s, char c)
 {
-        size_t  w;
-        size_t  i;
+	size_t	w;
+	size_t	i;
 
-        i = 0;
-        w = 0;
-        if (!s)
-                return (0);
-        while (s[i])
-        {
-                while (s[i] == c)
-                    i++;
-                if (s[i])
-                {
-                    w++;
-                    while (s[i] != c && s[i])
-                    i++;
-                }
-                
-        }
-        return (w);
+	i = 0;
+	w = 0;
+	if (!s)
+		return (0);
+	while (s[i])
+	{
+		while (s[i] == c)
+			i++;
+		if (s[i])
+		{
+			w++;
+			while (s[i] != c && s[i])
+				i++;
+		}
+	}
+	return (w);
 }
 
-char    **ft_split(char const *s, char c)
+char	**ft_split(char const *s, char c)
 {
-        char    **v;
-        size_t  words;
+	char	**v;
+	size_t	words;
 
-        words = c_words(s, c);// an algoritme to count words
-        v = malloc((words + 1) * sizeof(char *));
-        if (!v)
-                return (NULL);
-        if (!m_allo_copy(v, s, c))
-                return (NULL);
-        return (v);
+	words = c_words(s, c); // an algoritme to count words
+	v = malloc((words + 1) * sizeof(char *));
+	if (!v)
+		return (NULL);
+	if (!m_allo_copy(v, s, c))
+		return (NULL);
+	return (v);
 }

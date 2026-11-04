@@ -12,15 +12,17 @@
 
 #include "libft.h"
 
-int     ft_end(char const *s1, char const *set)
+int	ft_end(char const *s1, char const *set)
 {
-        int j = 0;
-        int k = 0;
+	int	j;
+	int	k;
 
-        if (!s1[0])
-            return -1;
+	j = 0;
+	k = 0;
+	if (!s1[0])
+		return (-1);
 	j = ft_strlen(s1) - 1;
-	while (j >= 0 )
+	while (j >= 0)
 	{
 		k = 0;
 		while (s1[j] != set[k] && set[k])
@@ -34,27 +36,29 @@ int     ft_end(char const *s1, char const *set)
 	}
 	return (j);
 }
-int     ft_start(char const *s1, char const *set)
+int	ft_start(char const *s1, char const *set)
 {
-        int i = 0;
-        int k = 0;
+	int	i;
+	int	k;
 
-        while (s1[i])
-        {
-                k = 0;
-                while (s1[i] != set[k] && set[k])
-                        k++;
-                if (!set[k])
-                        break;
-                else
-                        i++;
-        }
-        return i;
+	i = 0;
+	k = 0;
+	while (s1[i])
+	{
+		k = 0;
+		while (s1[i] != set[k] && set[k])
+			k++;
+		if (!set[k])
+			break ;
+		else
+			i++;
+	}
+	return (i);
 }
-char *ft_strtrim(char const *s1, char const *set)
+char	*ft_strtrim(char const *s1, char const *set)
 {
-	int 	i;
-	int	j;
+	int		i;
+	int		j;
 	char	*ptr;
 
 	i = 0;
@@ -73,7 +77,7 @@ char *ft_strtrim(char const *s1, char const *set)
 		ptr = ft_substr(s1, i, j - i + 1);
 	return (ptr);
 }
-/*int	main()
+/*int	main(void)
 {
 	printf(":%s:", ft_strtrim("vvvvvvv", NULL));
 }*/

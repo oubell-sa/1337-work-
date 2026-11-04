@@ -33,20 +33,20 @@ void	ft_lstadd_back(t_list **lst, t_list *new)
 
 /*int     main()
 {
-        t_list  *third = NULL;
-        third = malloc(sizeof(t_list));
-        (*third).content = "nooosa";
-        (*third).next = NULL;
+		t_list  *third = NULL;
+		third = malloc(sizeof(t_list));
+		(*third).content = "nooosa";
+		(*third).next = NULL;
 
-        t_list  *sec = NULL;
-        sec = malloc(sizeof(t_list));
-        (*sec).content = "saiid";
-        (*sec).next = NULL;
+		t_list  *sec = NULL;
+		sec = malloc(sizeof(t_list));
+		(*sec).content = "saiid";
+		(*sec).next = NULL;
 
-        t_list  *head = NULL;
-        head = malloc(sizeof(t_list));
-        head->content = "ba3iid";
-        head->next = sec;
+		t_list  *head = NULL;
+		head = malloc(sizeof(t_list));
+		head->content = "ba3iid";
+		head->next = sec;
 	ft_lstadd_back(&head, third);
 
 	printf("%s",(char *)sec->next->content);

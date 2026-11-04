@@ -14,7 +14,7 @@
 
 void	*ft_memset(void *s, int c, size_t n)
 {
-	size_t	b;
+	size_t			b;
 	unsigned char	*ptr;
 
 	ptr = (unsigned char *)s;
@@ -25,14 +25,14 @@ void	*ft_memset(void *s, int c, size_t n)
 		b++;
 		ptr++;
 	}
-	return s;
+	return (s);
 }
 
 /*#include <string.h>
-int	main()
+int	main(void)
 {
 	char	tab[] = "ssssh";
 	ft_memset(tab, 'b', -1);
 	printf("%s", tab);
-	return 0;
+	return (0);
 }*/

@@ -14,8 +14,8 @@
 
 int	ft_atoi(const char *nptr)
 {
-	int	i;
-	int	signe;
+	int		i;
+	int		signe;
 	long	result;
 
 	i = 0;
@@ -36,10 +36,10 @@ int	ft_atoi(const char *nptr)
 		result = result * 10 + nptr[i] - 48;
 		i++;
 	}
-	return ((int)(signe*result));
+	return ((int)(signe * result));
 }
 /*#include <stdlib.h>
-int	main()
+int	main(void)
 {
 	//int	a;
 

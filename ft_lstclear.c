@@ -10,14 +10,17 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include  "libft.h"
+#include "libft.h"
 
-void ft_lstclear(t_list **lst, void (*del)(void*))
+void	ft_lstclear(t_list **lst, void (*del)(void *))
 {
-	if (!lst || !*lst ||!del)
+	t_list	*iterate;
+	t_list	*next;
+
+	if (!lst || !*lst || !del)
 		return ;
-	t_list	*iterate = *lst;
-	t_list	*next = NULL;
+	iterate = *lst;
+	next = NULL;
 	while (iterate != NULL)
 	{
 		next = iterate->next;

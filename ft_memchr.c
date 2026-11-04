@@ -14,7 +14,7 @@
 
 void	*ft_memchr(const void *s, int c, size_t n)
 {
-	size_t	i;
+	size_t			i;
 	char unsigned	*b;
 
 	b = (char unsigned *)s;
@@ -30,7 +30,7 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	return (NULL);
 }
 /*#include <string.h>
-int	main()
+int	main(void)
 {
 	printf("%s", (char *)ft_memchr("saⵣii", 'b', 5));
 }*/

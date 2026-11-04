@@ -24,23 +24,25 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 	{
 		ncontent = f(lst->content);
 		jok = ft_lstnew(ncontent);
-		if(!jok)
+		if (!jok)
 		{
 			ft_lstclear(&head, del);
 			del(ncontent);
-			return NULL;
+			return (NULL);
 		}
 		else
 			ft_lstadd_back(&head, jok);
 		lst = lst->next;
 	}
-	return head;
+	return (head);
 }
 /*void	*faaa(void *ass)
 {
-	int	*b = malloc(4);
+	int	*b;
+
+	b = malloc(4);
 	if(!b)
-		return NULL;
+		return (NULL);
 	*b = *(int *)ass * 2;
 	return (b);
 }
@@ -48,7 +50,7 @@ void	dell(void *ass)
 {
 	free(ass);
 }
-int	main()
+int	main(void)
 {
 	t_list	*m = NULL;
 
@@ -57,19 +59,19 @@ int	main()
 	int	c = 6;
 
 	t_list  *third = NULL;
-        third = malloc(sizeof(t_list));
-        (*third).content = &c;
-        (*third).next = NULL;
+		third = malloc(sizeof(t_list));
+		(*third).content = &c;
+		(*third).next = NULL;
 
-        t_list  *sec = NULL;
-        sec = malloc(sizeof(t_list));
-        (*sec).content = &b;
-        (*sec).next = third;
+		t_list  *sec = NULL;
+		sec = malloc(sizeof(t_list));
+		(*sec).content = &b;
+		(*sec).next = third;
 
-        t_list  *head = NULL;
-        head = malloc(sizeof(t_list));
-        head->content = &a;
-        head->next = sec;
+		t_list  *head = NULL;
+		head = malloc(sizeof(t_list));
+		head->content = &a;
+		head->next = sec;
 
 	m = ft_lstmap(head, faaa, dell);
 	while (m)

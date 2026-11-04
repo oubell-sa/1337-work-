@@ -24,11 +24,11 @@ void	ft_putnbr_fd(int n, int fd)
 		nu *= -1;
 	}
 	if (nu > 9)
-		ft_putnbr_fd(nu/10, fd);
-	c = nu %10 + '0';
+		ft_putnbr_fd(nu / 10, fd);
+	c = nu % 10 + '0';
 	ft_putchar_fd(c, fd);
 }
-/*int	main()
+/*int	main(void)
 {
 	ft_putnbr_fd(-2147483648, 1);
 }*/

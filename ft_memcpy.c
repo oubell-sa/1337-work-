@@ -14,32 +14,32 @@
 
 void	*ft_memcpy(void *dest, const void *src, size_t n)
 {
-	size_t	b;
+	size_t				b;
 	const unsigned char	*m;
-	unsigned char	*j;
+	unsigned char		*j;
 
 	b = 0;
 	/*if (!dest || !src)
-		return NULL;*/
+		return (NULL);*/
 	m = (const unsigned char *)src;
 	j = (unsigned char *)dest;
-	if (dest == src)//questioned
+	if (dest == src) // questioned
 		return (dest);
 	while (b < n)
 	{
 		*j++ = *m++;
 		b++;
 	}
-	return dest;
+	return (dest);
 }
 /*
-#include <string.h>
 #include <stdio.h>
+#include <string.h>
 
-int	main()
+int	main(void)
 {
 	unsigned char	dest[] = "khorza";
 	size_t	i = -1;
 	printf("%s", (char *) memcpy(dest, dest, i));
-	return 0;
+	return (0);
 }*/

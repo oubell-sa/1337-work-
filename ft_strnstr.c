@@ -26,7 +26,7 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	while (j < len && big[j])
 	{
 		i = 0;
-		while (j + i < len && big[j+i] == little[i] && little[i])
+		while (j + i < len && big[j + i] == little[i] && little[i])
 		{
 			i++;
 		}
@@ -36,7 +36,7 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	}
 	return (NULL);
 }
-/*int	main()
+/*int	main(void)
 {
 	printf("%s", ft_strnstr("saiijiid", "bd", 8));
 }*/

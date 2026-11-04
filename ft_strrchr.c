@@ -14,10 +14,10 @@
 
 char	*ft_strrchr(const char *s, int c)
 {
-	size_t	i;
+	size_t		i;
 	const char	*p;
 
-	if(!s)
+	if (!s)
 		return (NULL);
 	p = NULL;
 	i = 0;

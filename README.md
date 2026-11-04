@@ -1,9 +1,10 @@
 *This project has been created as part of the 42 curriculum by \<saoubell>*
 
-# Libft
+#Libft
 
 ## Description
-Libft is a C library created as part of the 42 curriculum. The goal is to reimplement standard C library functions and create additional utility functions to use in future projects. Since some standard library functions are not allowed in 42 projects, Libft provides our own implementations that can be reused and expanded throughout the curriculum.
+Libft is a C library created as part of the 42 curriculum. The goal is to reimplement standard C library functions and create additional utility functions to use in future projects. Since some standard library functions are not allowed in 42 projects,
+	Libft provides our own implementations that can be reused and expanded throughout the curriculum.
 
 ## Instruction 
 
@@ -25,8 +26,9 @@ Available Makefile rules:
 ```
 ### Usage
 Include first the header in your code : 
-```c 
+```c
 #include "libft.h"
+
 ```
 than compile your program with the library :
 ```bash
@@ -36,11 +38,14 @@ cc -Werror -Wextra -Wall main.c libft.a
 #### Part 1 — Libc Functions
 Reimplementations of standard C functions, prefixed with ft_.
 ```
-Character type checking functions: ft_isalpha, ft_isdigit, ft_isalnum, ft_isascii, ft_isprint
+Character type checking functions: ft_isalpha, ft_isdigit, ft_isalnum,
+	ft_isascii, ft_isprint
 
-String operations: ft_strlen, ft_strlcpy, ft_strlcat, ft_strchr, ft_strrchr, ft_strncmp, ft_strnstr
+String operations: ft_strlen, ft_strlcpy, ft_strlcat, ft_strchr, ft_strrchr,
+	ft_strncmp, ft_strnstr
 
-Memory operations: ft_memset, ft_bzero, ft_memcpy, ft_memmove, ft_memchr, ft_memcmp
+Memory operations: ft_memset, ft_bzero, ft_memcpy, ft_memmove, ft_memchr,
+	ft_memcmp
 
 Case conversion: ft_toupper, ft_tolower
 
@@ -77,9 +82,9 @@ Functions for creating and manipulating linked lists using the t_list structure.
 ```c
 typedef struct		s_list
 {
-	void		*content;
+	void			*content;
 	struct s_list	*next;
-}			t_list;
+}					t_list;
 ```
 ```
 ft_lstnew : creates a new node
@@ -104,29 +109,47 @@ ft_lstmap : makes a new list by applying a function to each node
 ## Resources
 
 ### Documentation and References
-- [Linked Lists Learn-C.org](https://www.learn-c.org/en/Linked_lists): Used to understand linked lists, their structure, and how to manipulate nodes in C.
+- [Linked Lists Learn-C.org](https://www.learn-c.org/en/Linked_lists): Used to understand linked lists,
+	their structure, and how to manipulate nodes in C.
 
 - [Structures – Learn-C.org](https://www.learn-c.org/en/Structures): Used to understand structures in C and how to organize related data using struct.
 
 - [Function Pointers – Learn-C.org]( https://www.learn-c.org/en/Function_Pointers): Used to understand function pointers and how to use them to call functions dynamically.
 
-- [Python Tutor – Code Visualizer](https://pythontutor.com/visualize.html#): Used to visualize code execution step by step, helping understand program flow, variable values, memory allocation, and pointer behavior.
+- [Python Tutor – Code Visualizer](https://pythontutor.com/visualize.html#): Used to visualize code execution step by step,
+	helping understand program flow, variable values, memory allocation,
+	and pointer behavior.
 
-- [Makefile Tutorial](https://makefiletutorial.com/): Used to understand Makefiles, compilation rules, dependencies, and how to automate the build process.
+- [Makefile Tutorial](https://makefiletutorial.com/): Used to understand Makefiles,
+	compilation rules, dependencies, and how to automate the build process.
 
 ### AI Usage
-Throughout this project, I used AI primarily as a learning assistant and personal tutor.
+Throughout this project,
+	I used AI primarily as a learning assistant and personal tutor.
 
 My approach to using AI was the following:
 
-- Understanding the Assignments: I provided AI with the project subject and assignments and asked it to explain the requirements, break them down into smaller tasks, and help me understand what was expected before starting the implementation.
+- Understanding the Assignments: I provided AI with the project subject and assignments and asked it to explain the requirements,
+	break them down into smaller tasks,
+	and help me understand what was expected before starting the implementation.
 
-- Hints Instead of Solutions: Whenever I got stuck or lost while working on a problem, I asked AI for hints and guidance rather than complete solutions. The goal was to figure things out myself and improve my problem-solving skills.
+- Hints Instead of Solutions: Whenever I got stuck or lost while working on a problem,
+	I asked AI for hints and guidance rather than complete solutions. The goal was to figure things out myself and improve my problem-solving skills.
 
-- Exploring New Concepts: Whenever I discovered a new topic during the project, I asked AI to generate a list of questions to help me explore and understand it more deeply. This included topics such as file descriptors, function pointers, Makefiles, memory management, and other C programming concepts.
+- Exploring New Concepts: Whenever I discovered a new topic during the project,
+	I asked AI to generate a list of questions to help me explore and understand it more deeply. This included topics such as file descriptors,
+	function pointers, Makefiles, memory management,
+	and other C programming concepts.
 
-- Step-by-Step Diagrams: I regularly asked AI to create diagrams explaining processes step by step. This helped me visualize how things work internally, understand the relationships between different components, and digest complex concepts more easily.
+- Step-by-Step Diagrams: I regularly asked AI to create diagrams explaining processes step by step. This helped me visualize how things work internally,
+	understand the relationships between different components,
+	and digest complex concepts more easily.
 
-- Code Understanding and Debugging: I occasionally used AI to explain code behavior, clarify error messages, and help me understand possible debugging approaches.
+- Code Understanding and Debugging: I occasionally used AI to explain code behavior,
+	clarify error messages,
+	and help me understand possible debugging approaches.
 
-Overall, AI was used as an interactive learning tool to guide my understanding throughout the project, encourage independent problem-solving, and help me explore concepts beyond the immediate requirements of the assignment.
+Overall,
+	AI was used as an interactive learning tool to guide my understanding throughout the project,
+	encourage independent problem-solving,
+	and help me explore concepts beyond the immediate requirements of the assignment.

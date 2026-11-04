@@ -10,7 +10,6 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-
 #include "libft.h"
 
 void	ft_lstadd_front(t_list **lst, t_list *new)
@@ -19,7 +18,7 @@ void	ft_lstadd_front(t_list **lst, t_list *new)
 	*lst = new;
 }
 
-/*int	main()
+/*int	main(void)
 {
 	//printf("%zu \n",sizeof(t_list));
 	int	b = 7;
@@ -27,15 +26,15 @@ void	ft_lstadd_front(t_list **lst, t_list *new)
 	t_list	*new = NULL;
 	new = malloc(sizeof(t_list));
 	if (!new)
-		return 0;
+		return (0);
 	(*new).content = &b;
 	(*new).next = NULL;
-	
+
 	int	c = 8;
 	t_list	*oldn = NULL;
 	oldn = malloc(sizeof(t_list));
 	if (!oldn)
-		return 0;
+		return (0);
 	oldn->content = &c;
 	oldn->next = NULL;
 
@@ -51,4 +50,4 @@ void	ft_lstadd_front(t_list **lst, t_list *new)
 	printf("new: %d\n", *(int *)new->content);//7 one 7
 	printf("oldn: %d\n", *(int *)oldn->content);//7 one 8
 	printf("oldn next: %d\n", *(int *)oldn->next->content);//8 one 20
-}*/	
+}*/

@@ -22,12 +22,12 @@ int	ft_toupper(int c)
 }
 /*int main()
 {
-    char ch;
+	char ch;
 
-    printf("Enter a character: ");
-    scanf("%c", &ch);
+	printf("Enter a character: ");
+	scanf("%c", &ch);
 
-    printf("Uppercase: %c\n", ft_toupper(ch));
+	printf("Uppercase: %c\n", ft_toupper(ch));
 
-    return 0;
+	return (0);
 }*/

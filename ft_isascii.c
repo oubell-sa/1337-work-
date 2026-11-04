@@ -19,7 +19,7 @@ int	ft_isascii(int c)
 	return (0);
 }
 /*
-int	main()
+int	main(void)
 {
 	printf("%d", ft_isascii(0));
 	printf("%d", isascii(0));

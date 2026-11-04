@@ -12,21 +12,20 @@
 
 #include "libft.h"
 
- void	*ft_memmove(void *dest, const void *src, size_t n)
+void	*ft_memmove(void *dest, const void *src, size_t n)
 {
-	 unsigned char	*p;
-	 const unsigned char	*b;
-	 //size_t		i = n;
+	unsigned char		*p;
+	const unsigned char	*b;
 
-	 p = (unsigned char *)dest;
-	 b = (const unsigned char*)src;
-	if(dest == NULL || !src)
-		return NULL;
+	p = (unsigned char *)dest;
+	b = (const unsigned char *)src;
+	if (dest == NULL || !src)
+		return (NULL);
 	if (p <= b)
 	{
 		ft_memcpy(dest, src, n);
 		printf("saiid");
-		return dest;
+		return (dest);
 	}
 	else
 	{
@@ -36,12 +35,12 @@
 			n--;
 		}
 	}
-	return dest;
+	return (dest);
 }
 /*
+#include "libft.h"
 #include <stdio.h>
 #include <string.h>
-#include "libft.h"
 
 int	main(void)
 {

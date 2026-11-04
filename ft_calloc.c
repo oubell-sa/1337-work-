@@ -17,7 +17,7 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	void	*p;
 	size_t	m;
 
-	if (size != 0 && nmemb  > SIZE_MAX / size)
+	if (size != 0 && nmemb > SIZE_MAX / size)
 		return (NULL);
 	if (nmemb == 0 || size == 0)
 	{
@@ -31,7 +31,7 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	ft_memset(p, 0, m);
 	return (p);
 }
-/*int	main()
+/*int	main(void)
 {
 	int	*p;
 	p = ft_calloc(1844674407370955161, 100);
@@ -40,15 +40,15 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	free (p);
 	//int     *c;
 
-    c = calloc(0, 0);
-    printf("%p", c);
+	c = calloc(0, 0);
+	printf("%p", c);
 	free (p);
 	while (i < 4)
 	{
 		printf("%d",p[i]);
 		i++;
 	}
-	return 0;
+	return (0);
 	size_t	g = 1844674407370955161 * 100;
 	printf("%zu", g);
 }*/

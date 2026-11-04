@@ -12,23 +12,21 @@
 
 #include "libft.h"
 
-//void	ft_putchar_fd(char c, int fd);
 void	ft_putstr_fd(char *s, int fd)
 {
 	int	i;
-	
+
 	i = 0;
 	if (!s)
 		return ;
 	while (s[i])
 	{
 		ft_putchar_fd(s[i], fd);
-		//write(fd, &s[i], 1);
 		i++;
 	}
 }
 
-/*int	main()
+/*int	main(void)
 {
 	ft_putstr_fd("saiid", 1);
 }*/

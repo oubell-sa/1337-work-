@@ -15,17 +15,17 @@
 t_list	*ft_lstnew(void *content)
 {
 	t_list	*head;
-	
+
 	head = NULL;
 	head = malloc(sizeof(t_list));
 	if (!head)
-		return NULL;
+		return (NULL);
 	(*head).content = content;
 	(*head).next = NULL;
 	return (head);
 }
 
-/*int	main()
+/*int	main(void)
 {
 	//int	b = 4;
 	t_list	*num = ft_lstnew(NULL);

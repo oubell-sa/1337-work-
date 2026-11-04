@@ -40,17 +40,17 @@ static int	ft_count(int n)
 char	*ft_itoa(int n)
 {
 	char	*num;
-	long 	i;
+	long	i;
 	int		b;
 	int		s;
 
 	s = 1;
 	i = n;
 	b = ft_count(n);
-	num = malloc((b + 1)* sizeof(char));
+	num = malloc((b + 1) * sizeof(char));
 	if (!num)
 		return (NULL);
-	if(i < 0)
+	if (i < 0)
 	{
 		i *= -1;
 		s = -1;
@@ -59,12 +59,12 @@ char	*ft_itoa(int n)
 	b--;
 	while (b >= 0)
 	{
-		if(s == -1 && b == 0)
+		if (s == -1 && b == 0)
 		{
 			num[0] = '-';
 			break ;
 		}
-		num[b] = (i % 10 ) + 48;
+		num[b] = (i % 10) + 48;
 		i /= 10;
 		b--;
 	}
@@ -74,5 +74,5 @@ char	*ft_itoa(int n)
 {
 
 	printf("%s", ft_itoa(-30));
-    return (0);
+	return (0);
 }*/

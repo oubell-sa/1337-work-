@@ -15,12 +15,11 @@
 unsigned int	ft_lstsize(t_list *lst)
 {
 	unsigned int	i;
+	t_list			*ind_p;
 
 	i = 0;
-	t_list	*ind_p;
-	
 	if (!lst)
-		return 0;
+		return (0);
 	ind_p = lst;
 	while (ind_p != NULL)
 	{
@@ -30,17 +29,17 @@ unsigned int	ft_lstsize(t_list *lst)
 	return (i);
 }
 
-/*int	main()
+/*int	main(void)
 {
 	t_list  *third = NULL;
-        third = malloc(sizeof(t_list));
-        (*third).content = "nooosa";
-        (*third).next = NULL;
+		third = malloc(sizeof(t_list));
+		(*third).content = "nooosa";
+		(*third).next = NULL;
 
 	t_list  *sec = NULL;
-        sec = malloc(sizeof(t_list));
-        (*sec).content = "saiid";
-        (*sec).next = third;
+		sec = malloc(sizeof(t_list));
+		(*sec).content = "saiid";
+		(*sec).next = third;
 
 	t_list	*head = NULL;
 	head = malloc(sizeof(t_list));

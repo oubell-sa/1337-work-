@@ -10,7 +10,6 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-
 #include "libft.h"
 
 size_t	ft_strlcat(char *dst, const char *src, size_t size)
@@ -39,7 +38,7 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	return (dst_len + src_len);
 }
 /*#include <bsd/string.h>
-int	main()
+int	main(void)
 {
 	int	b = 0;
 	char	dest[] = "lalal ";

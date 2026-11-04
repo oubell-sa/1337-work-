@@ -23,20 +23,20 @@ void	ft_lstiter(t_list *lst, void (*f)(void *))
 
 /*int     main()
 {
-        t_list  *third = NULL;
-        third = malloc(sizeof(t_list));
-        (*third).content = ft_substr("nooosa", 0, 6);
-        (*third).next = NULL;
+		t_list  *third = NULL;
+		third = malloc(sizeof(t_list));
+		(*third).content = ft_substr("nooosa", 0, 6);
+		(*third).next = NULL;
 
-        t_list  *sec = NULL;
-        sec = malloc(sizeof(t_list));
-        (*sec).content = ft_substr("saiid", 0, 5);
-        (*sec).next = third;
+		t_list  *sec = NULL;
+		sec = malloc(sizeof(t_list));
+		(*sec).content = ft_substr("saiid", 0, 5);
+		(*sec).next = third;
 
-        t_list  *head = NULL;
-        head = malloc(sizeof(t_list));
-        head->content = ft_substr("ba3iid", 0, 6);
-        head->next = sec;
+		t_list  *head = NULL;
+		head = malloc(sizeof(t_list));
+		head->content = ft_substr("ba3iid", 0, 6);
+		head->next = sec;
 
 	t_list *zkrkr = head;
 	ft_lstiter(head, ft_upper);
