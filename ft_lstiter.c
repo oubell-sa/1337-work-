@@ -6,25 +6,11 @@
 /*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/26 23:52:38 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/29 21:11:19 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/11/04 01:41:54 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-void	ft_upper(void *content)
-{
-	int	i;
-	char	*khadija;
-
-	i = 0;
-	khadija = (char *)content;
-	while (khadija[i])
-	{
-		if (khadija[i] >= 97 && khadija[i] <= 122)
-			khadija[i] -= 32;
-		i++;
-	}
-}
 
 void	ft_lstiter(t_list *lst, void (*f)(void *))
 {
@@ -35,7 +21,7 @@ void	ft_lstiter(t_list *lst, void (*f)(void *))
 	}
 }
 
-int     main()
+/*int     main()
 {
         t_list  *third = NULL;
         third = malloc(sizeof(t_list));
@@ -60,4 +46,4 @@ int     main()
 		printf("%s\n", (char *)zkrkr->content);
 		zkrkr = zkrkr->next;
 	}
-}
+}*/

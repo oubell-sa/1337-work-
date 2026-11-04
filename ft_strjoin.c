@@ -6,7 +6,7 @@
 /*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/19 09:38:56 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/29 21:11:58 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/11/04 01:38:32 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,11 +41,11 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	p[i] = '\0';
 	return (p);
 }
-int	main()
+/*int	main()
 {
 	char	b[] = "";
 	char	s[] = "";
 	char *p = ft_strjoin(b, s);
 	printf("%s", p);
 	free (p);
-}
+}*/

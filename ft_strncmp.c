@@ -6,7 +6,7 @@
 /*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/16 16:28:57 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/29 21:12:06 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/11/04 01:38:57 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,8 +26,8 @@ int	ft_strncmp(const char *s1, const char *s2, size_t n)
 	}
 	return 0;
 }
-#include <string.h> 
+/*#include <string.h> 
 int	main()
 {
 	printf("%d", ft_strncmp("had", "had", -1));
-}
+}*/

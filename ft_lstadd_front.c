@@ -6,7 +6,7 @@
 /*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/29 20:59:16 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/30 17:16:37 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/11/03 21:46:31 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,6 @@ void	ft_lstadd_front(t_list **lst, t_list *new)
 {
 	new->next = *lst;
 	*lst = new;
-	//printf("the  %d\n", *(int*)new->next->next->content);
 }
 
 /*int	main()

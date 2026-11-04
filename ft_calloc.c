@@ -6,7 +6,7 @@
 /*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 12:27:27 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/31 16:20:29 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/11/04 02:19:13 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,7 +33,7 @@ void	*ft_calloc(size_t nmemb, size_t size)
 }
 /*int	main()
 {
-	/*int	*p;
+	int	*p;
 	p = ft_calloc(1844674407370955161, 100);
 	//int	i = 0;
 	printf("%p\n", p);

@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_lstmap.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/03 20:40:18 by saoubell          #+#    #+#             */
+/*   Updated: 2026/11/04 01:43:05 by saoubell         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
 
 t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
@@ -24,7 +36,7 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 	}
 	return head;
 }
-void	*faaa(void *ass)
+/*void	*faaa(void *ass)
 {
 	int	*b = malloc(4);
 	if(!b)
@@ -69,4 +81,4 @@ int	main()
 	free(sec);
 	free(head);
 	free(m);
-}
+}*/

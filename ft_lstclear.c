@@ -6,18 +6,15 @@
 /*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/26 22:45:40 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/29 21:11:14 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/11/04 01:40:29 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include  "libft.h"
-void	del(void *content)
-{
-	free(content);
-}
+
 void ft_lstclear(t_list **lst, void (*del)(void*))
 {
-	if (!lst)
+	if (!lst || !*lst ||!del)
 		return ;
 	t_list	*iterate = *lst;
 	t_list	*next = NULL;

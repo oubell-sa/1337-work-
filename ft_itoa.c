@@ -6,7 +6,7 @@
 /*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/21 09:14:39 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/31 14:55:43 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/11/04 01:40:04 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -73,8 +73,8 @@ char	*ft_itoa(int n)
 	return (num);
 }
 
-int		main()
+/*int		main()
 {
 	printf("%s", ft_itoa(67));
 
-}
+}*/

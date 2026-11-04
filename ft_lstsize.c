@@ -6,7 +6,7 @@
 /*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/26 09:42:48 by saoubell          #+#    #+#             */
-/*   Updated: 2026/10/29 21:11:24 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/11/03 21:50:26 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,11 @@ unsigned int	ft_lstsize(t_list *lst)
 	unsigned int	i;
 
 	i = 0;
-	t_list	*ind_p = lst;
+	t_list	*ind_p;
+	
+	if (!lst)
+		return 0;
+	ind_p = lst;
 	while (ind_p != NULL)
 	{
 		i++;
