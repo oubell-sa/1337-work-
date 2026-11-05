@@ -31,24 +31,3 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	ft_memset(p, 0, m);
 	return (p);
 }
-/*int	main(void)
-{
-	int	*p;
-	p = ft_calloc(1844674407370955161, 100);
-	//int	i = 0;
-	printf("%p\n", p);
-	free (p);
-	//int     *c;
-
-	c = calloc(0, 0);
-	printf("%p", c);
-	free (p);
-	while (i < 4)
-	{
-		printf("%d",p[i]);
-		i++;
-	}
-	return (0);
-	size_t	g = 1844674407370955161 * 100;
-	printf("%zu", g);
-}*/

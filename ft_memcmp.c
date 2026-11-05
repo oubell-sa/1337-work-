@@ -18,6 +18,8 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 	const unsigned char	*p;
 	const unsigned char	*b;
 
+	if (!s1 || !s2)
+		return (0);
 	if (n == 0)
 		return (0);
 	i = 0;
@@ -29,12 +31,3 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 		i++;
 	return (p[i] - b[i]);
 }
-/*
-#include <stdio.h>
-#include <string.h>
-
-int	main(void)
-{
-	printf("%d\n", ft_memcmp("sss", "sss", -1));
-	printf("%d", memcmp("sss", "sss", -1));
-}*/

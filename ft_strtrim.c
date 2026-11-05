@@ -12,7 +12,7 @@
 
 #include "libft.h"
 
-int	ft_end(char const *s1, char const *set)
+static int	ft_end(char const *s1, char const *set)
 {
 	int	j;
 	int	k;
@@ -36,7 +36,8 @@ int	ft_end(char const *s1, char const *set)
 	}
 	return (j);
 }
-int	ft_start(char const *s1, char const *set)
+
+static int	ft_start(char const *s1, char const *set)
 {
 	int	i;
 	int	k;
@@ -55,6 +56,7 @@ int	ft_start(char const *s1, char const *set)
 	}
 	return (i);
 }
+
 char	*ft_strtrim(char const *s1, char const *set)
 {
 	int		i;
@@ -77,7 +79,3 @@ char	*ft_strtrim(char const *s1, char const *set)
 		ptr = ft_substr(s1, i, j - i + 1);
 	return (ptr);
 }
-/*int	main(void)
-{
-	printf(":%s:", ft_strtrim("vvvvvvv", NULL));
-}*/

@@ -19,10 +19,12 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 
 	i = 0;
 	j = 0;
-	if (!big || !little)
+	if (!little)
 		return (NULL);
 	if (little[0] == '\0')
 		return ((char *)big);
+	if (!big)
+		return (NULL);
 	while (j < len && big[j])
 	{
 		i = 0;
@@ -36,7 +38,3 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	}
 	return (NULL);
 }
-/*int	main(void)
-{
-	printf("%s", ft_strnstr("saiijiid", "bd", 8));
-}*/

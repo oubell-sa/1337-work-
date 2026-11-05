@@ -17,10 +17,10 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	size_t			i;
 	char unsigned	*b;
 
-	b = (char unsigned *)s;
-	i = 0;
 	if (!s)
 		return (NULL);
+	b = (char unsigned *)s;
+	i = 0;
 	while (i < n)
 	{
 		if (b[i] == (unsigned char)c)
@@ -29,8 +29,3 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	}
 	return (NULL);
 }
-/*#include <string.h>
-int	main(void)
-{
-	printf("%s", (char *)ft_memchr("saⵣii", 'b', 5));
-}*/

@@ -38,12 +38,3 @@ int	ft_atoi(const char *nptr)
 	}
 	return ((int)(signe * result));
 }
-/*#include <stdlib.h>
-int	main(void)
-{
-	//int	a;
-
-	//a = ft_atoi(NULL);
-	printf("%d", atoi(" her--320ls"));
-	//printf ("%d", atoi(NULL));
-}*/

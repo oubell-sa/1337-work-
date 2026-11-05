@@ -18,28 +18,19 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 	const unsigned char	*m;
 	unsigned char		*j;
 
+	if ((n == 0) && (!dest || !src))
+		return (dest);
+	if (dest == src)
+		return (dest);
+	if (!dest || !src)
+		return (NULL);
 	b = 0;
-	/*if (!dest || !src)
-		return (NULL);*/
 	m = (const unsigned char *)src;
 	j = (unsigned char *)dest;
-	if (dest == src) // questioned
-		return (dest);
 	while (b < n)
 	{
 		*j++ = *m++;
 		b++;
 	}
-	return (dest);
+	return ((void *)j);
 }
-/*
-#include <stdio.h>
-#include <string.h>
-
-int	main(void)
-{
-	unsigned char	dest[] = "khorza";
-	size_t	i = -1;
-	printf("%s", (char *) memcpy(dest, dest, i));
-	return (0);
-}*/

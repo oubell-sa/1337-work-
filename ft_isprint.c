@@ -18,11 +18,3 @@ int	ft_isprint(int c)
 		return (1);
 	return (0);
 }
-/*
-#include <ctype.h>
-
-int	main(void)
-{
-	printf("%d\n", ft_isprint(94));
-	printf("%d\n", isprint(94));
-}*/

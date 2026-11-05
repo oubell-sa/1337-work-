@@ -37,6 +37,21 @@ static int	ft_count(int n)
 	return (i);
 }
 
+static void	ft_insert(int s, int b, char *num, long i)
+{
+	while (b >= 0)
+	{
+		if (s == -1 && b == 0)
+		{
+			num[0] = '-';
+			break ;
+		}
+		num[b] = (i % 10) + 48;
+		i /= 10;
+		b--;
+	}
+}
+
 char	*ft_itoa(int n)
 {
 	char	*num;
@@ -57,22 +72,6 @@ char	*ft_itoa(int n)
 	}
 	num[b] = '\0';
 	b--;
-	while (b >= 0)
-	{
-		if (s == -1 && b == 0)
-		{
-			num[0] = '-';
-			break ;
-		}
-		num[b] = (i % 10) + 48;
-		i /= 10;
-		b--;
-	}
+	ft_insert(s, b, num, i);
 	return (num);
 }
-/*int main(void)
-{
-
-	printf("%s", ft_itoa(-30));
-	return (0);
-}*/

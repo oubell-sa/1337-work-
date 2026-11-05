@@ -35,8 +35,3 @@ size_t	ft_strlcpy(char *dest, const char *src, size_t size)
 	dest[i] = '\0';
 	return (src_len);
 }
-/*int	main(void)
-{
-	printf("%zu", ft_strlcpy(NULL, "hello", 0));
-	//printf("%zu", strlcpy(NULL, NULL, 0));
-}*/

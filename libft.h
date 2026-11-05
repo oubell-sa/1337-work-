@@ -1,9 +1,6 @@
-#ifndef libft_h
-# define libft_h
-
-# include <stddef.h>
+#ifndef LIBFT_H
+# define LIBFT_H
 # include <stdint.h>
-# include <stdio.h>
 # include <stdlib.h>
 # include <unistd.h>
 

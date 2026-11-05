@@ -16,6 +16,8 @@ int	ft_strncmp(const char *s1, const char *s2, size_t n)
 {
 	size_t	b;
 
+	if (!s1 || !s2)
+		return (0);
 	b = 0;
 	if (s1 == s2)
 		return (0);
@@ -27,8 +29,3 @@ int	ft_strncmp(const char *s1, const char *s2, size_t n)
 	}
 	return (0);
 }
-/*#include <string.h>
-int	main(void)
-{
-	printf("%d", ft_strncmp("had", "had", -1));
-}*/

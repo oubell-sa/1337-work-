@@ -11,18 +11,14 @@
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
 
-int	allo(char **v, int position, int len)
+static int	allo(char **v, int position, int len)
 {
 	int	i;
 
 	v[position] = malloc((len + 1) * sizeof(char));
-	// allocating the sub pointer
 	i = 0;
-	if (v[position] == NULL) // making sure our allocation is safe
+	if (v[position] == NULL)
 	{
 		while (i < position)
 		{
@@ -32,16 +28,29 @@ int	allo(char **v, int position, int len)
 		free(v);
 		return (0);
 	}
-	return (1); // allocating went fine
+	return (1);
 }
 
-int	m_allo_copy(char **v, char const *s, char sep)
+static int	ft_countall(int *i, char const *s, char sep)
+{
+	int	len;
+
+	len = 0;
+	while (s[*i] != sep && s[*i])
+	{
+		len++;
+		(*i)++;
+	}
+	return (len);
+}
+
+static int	m_allo_copy(char **v, char const *s, char sep)
 {
 	int	i;
 	int	len;
 	int	start;
+	int	position;
 
-	int position; // the position of the pointer of first degree (v[0.1.2.])
 	i = 0;
 	position = 0;
 	while (s[i])
@@ -50,33 +59,26 @@ int	m_allo_copy(char **v, char const *s, char sep)
 		while (s[i] == sep)
 			i++;
 		start = i;
-		while (s[i] != sep && s[i])
-		{
-			len++;
-			i++;
-		}
+		len = ft_countall(&i, s, sep);
 		if (len)
 		{
 			if (!allo(v, position, len))
 				return (0);
-			else
-				ft_strlcpy(v[position], &s[start], len + 1);
+			ft_strlcpy(v[position], &s[start], len + 1);
 			position++;
 		}
 	}
-	v[position] = NULL; // nulling the last spot at c[words]
+	v[position] = NULL;
 	return (1);
 }
 
-size_t	c_words(char const *s, char c)
+static size_t	c_words(char const *s, char c)
 {
 	size_t	w;
 	size_t	i;
 
 	i = 0;
 	w = 0;
-	if (!s)
-		return (0);
 	while (s[i])
 	{
 		while (s[i] == c)
@@ -96,7 +98,9 @@ char	**ft_split(char const *s, char c)
 	char	**v;
 	size_t	words;
 
-	words = c_words(s, c); // an algoritme to count words
+	if (!s)
+		return (NULL);
+	words = c_words(s, c);
 	v = malloc((words + 1) * sizeof(char *));
 	if (!v)
 		return (NULL);

@@ -17,15 +17,15 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	unsigned char		*p;
 	const unsigned char	*b;
 
-	p = (unsigned char *)dest;
-	b = (const unsigned char *)src;
+	if ((n == 0) && (!dest || !src))
+		return (dest);
 	if (dest == NULL || !src)
 		return (NULL);
-	if (p <= b)
+	p = (unsigned char *)dest;
+	b = (const unsigned char *)src;
+	if (p < b)
 	{
 		ft_memcpy(dest, src, n);
-		printf("saiid");
-		return (dest);
 	}
 	else
 	{
@@ -35,15 +35,5 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 			n--;
 		}
 	}
-	return (dest);
+	return ((void *)p);
 }
-/*
-#include "libft.h"
-#include <stdio.h>
-#include <string.h>
-
-int	main(void)
-{
-	char	str1[50] = "Hello, World!";
-	printf(":%s:", (char *)memmove(str1, str1, -1));
-}*/

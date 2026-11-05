@@ -12,6 +12,19 @@
 
 #include "libft.h"
 
+static int	ft_copy(const char *s1, char *p)
+{
+	size_t	i;
+
+	i = 0;
+	while (s1[i])
+	{
+		p[i] = s1[i];
+		i++;
+	}
+	return (i);
+}
+
 char	*ft_strjoin(char const *s1, char const *s2)
 {
 	size_t	s_allo;
@@ -27,11 +40,7 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	p = malloc(s_allo + 1);
 	if (!p)
 		return (NULL);
-	while (s1[i])
-	{
-		p[i] = s1[i];
-		i++;
-	}
+	i = ft_copy(s1, p);
 	while (s2[j])
 	{
 		p[i] = s2[j];
@@ -41,11 +50,3 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	p[i] = '\0';
 	return (p);
 }
-/*int	main(void)
-{
-	char	b[] = "";
-	char	s[] = "";
-	char *p = ft_strjoin(b, s);
-	printf("%s", p);
-	free (p);
-}*/

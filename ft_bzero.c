@@ -16,9 +16,3 @@ void	ft_bzero(void *s, size_t n)
 {
 	ft_memset(s, '\0', n);
 }
-/*int	main(void)
-{
-	char	s[] = "saiid";
-	ft_bzero(s, 3);
-	printf("%c", s[2]);
-}*/

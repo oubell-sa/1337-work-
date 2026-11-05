@@ -28,7 +28,3 @@ void	ft_putnbr_fd(int n, int fd)
 	c = nu % 10 + '0';
 	ft_putchar_fd(c, fd);
 }
-/*int	main(void)
-{
-	ft_putnbr_fd(-2147483648, 1);
-}*/

@@ -25,25 +25,3 @@ t_list	*ft_lstlast(t_list *lst)
 	}
 	return (ptri);
 }
-
-/*int     main()
-{
-		t_list  *third = NULL;
-		third = malloc(sizeof(t_list));
-		(*third).content = "nooosa";
-		(*third).next = NULL;
-
-		t_list  *sec = NULL;
-		sec = malloc(sizeof(t_list));
-		(*sec).content = "saiid";
-		(*sec).next = third;
-
-		t_list  *head = NULL;
-		head = malloc(sizeof(t_list));
-		head->content = "ba3iid";
-		head->next = sec;
-
-	t_list	*b = ft_lstlast(head);
-	printf("the number of nodes are : %p\n", (char *)b->content);
-	printf("the number of nodes are : %p\n", (char *)(*third).content);
-}*/

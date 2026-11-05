@@ -19,15 +19,3 @@ void	ft_lstdelone(t_list *lst, void (*del)(void *))
 	del(lst->content);
 	free(lst);
 }
-
-/*int	main(void)
-{
-	t_list	*head = NULL;
-	head = malloc(sizeof(t_list));
-	head->content = NULL;//ft_substr("said", 1, 4);
-	head->next = NULL;
-	printf("%s\n", (char *)head->content);
-
-	ft_lstdelone(head, del);
-	printf("%s", (char *)head->content);
-}*/

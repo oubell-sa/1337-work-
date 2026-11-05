@@ -18,6 +18,8 @@ char	*ft_strdup(const char *s)
 	char	*p;
 	int		n;
 
+	if (!s)
+		return (NULL);
 	i = 0;
 	n = ft_strlen(s);
 	p = malloc(n + 1);

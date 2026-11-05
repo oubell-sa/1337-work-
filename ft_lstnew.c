@@ -24,10 +24,3 @@ t_list	*ft_lstnew(void *content)
 	(*head).next = NULL;
 	return (head);
 }
-
-/*int	main(void)
-{
-	//int	b = 4;
-	t_list	*num = ft_lstnew(NULL);
-	printf("%d", *(int *)(*num).content);
-}*/
