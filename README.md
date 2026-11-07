@@ -1,6 +1,6 @@
 *This project has been created as part of the 42 curriculum by saoubell*
 
-#Libft
+# Libft
 
 ## Description
 Libft is a C library created as part of the 42 curriculum. The goal is to reimplement standard C library functions and create additional utility functions to use in future projects. Since some standard library functions are not allowed in 42 projects,

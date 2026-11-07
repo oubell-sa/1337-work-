@@ -17,12 +17,8 @@ char	*ft_strrchr(const char *s, int c)
 	size_t		i;
 	const char	*p;
 
-	if (!s)
-		return (NULL);
 	p = NULL;
 	i = 0;
-	if (!s)
-		return (NULL);
 	while (s[i])
 	{
 		if (s[i] == (unsigned char)c)

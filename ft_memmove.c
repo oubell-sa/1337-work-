@@ -17,10 +17,6 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	unsigned char		*p;
 	const unsigned char	*b;
 
-	if ((n == 0) && (!dest || !src))
-		return (dest);
-	if (dest == NULL || !src)
-		return (NULL);
 	p = (unsigned char *)dest;
 	b = (const unsigned char *)src;
 	if (p < b)
@@ -35,5 +31,5 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 			n--;
 		}
 	}
-	return ((void *)p);
+	return (dest);
 }

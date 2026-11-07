@@ -18,12 +18,6 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 	const unsigned char	*m;
 	unsigned char		*j;
 
-	if ((n == 0) && (!dest || !src))
-		return (dest);
-	if (dest == src)
-		return (dest);
-	if (!dest || !src)
-		return (NULL);
 	b = 0;
 	m = (const unsigned char *)src;
 	j = (unsigned char *)dest;
@@ -32,5 +26,5 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 		*j++ = *m++;
 		b++;
 	}
-	return ((void *)j);
+	return ((void *)dest);
 }

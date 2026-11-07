@@ -20,8 +20,6 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 
 	i = 0;
 	dst_len = 0;
-	if (!dst || !src)
-		return (0);
 	while (dst[dst_len] && dst_len < size)
 		dst_len++;
 	src_len = ft_strlen(src);
@@ -37,12 +35,3 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	dst[dst_len + i] = '\0';
 	return (dst_len + src_len);
 }
-/*#include <bsd/string.h>
-int	main(void)
-{
-	int	b = 0;
-	char	dest[] = "lalal ";
-	b = strlcat(dest, "saiid", 6);
-	printf("%s\n", dest);
-	printf("%d", b);
-}*/
